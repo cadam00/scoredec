@@ -7,7 +7,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/cadam00/scoredec/blob/main/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/cadam00/scoredec/blob/v0.1.4/DESCRIPTION)
 
 Adam C (2026). *scoredec: S-Core Graph Decomposition*. R package version
 0.1.4, <https://github.com/cadam00/scoredec>.
