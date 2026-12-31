@@ -1,5 +1,12 @@
 # Changelog
 
+## scoredec 0.1.4
+
+### Major changes
+
+- Set `loops = "twice"` where needed. Thanks to Szabolcs Horvát
+  ([@szhorvat](https://github.com/szhorvat)) for the suggestion.
+
 ## scoredec 0.1.3
 
 ### Major changes

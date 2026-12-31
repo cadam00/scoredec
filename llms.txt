@@ -30,7 +30,7 @@ please use:
 
 Alternatively, to cite the latest development version, please use:
 
-> Adam, C. (2027). scoredec: S-Core Graph Decomposition (v0.1.3).
+> Adam, C. (2027). scoredec: S-Core Graph Decomposition (v0.1.4).
 > Zenodo. <https://doi.org/10.5281/zenodo.13743047>.
 
 ## **s-core algorithm**

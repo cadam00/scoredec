@@ -88,8 +88,8 @@ scoredec::s_coreness(g = NULL, W = W, mode = "in"))
 g <- igraph::graph_from_adjacency_matrix(adjmatrix = W,
                                          mode      = "undirected",
                                          weighted  = TRUE,
-                                         loops     = "once")
-#> Error in igraph::graph_from_adjacency_matrix(adjmatrix = W, mode = "undirected",     weighted = TRUE, loops = "once"): unused argument (loops = "once")
+                                         loops     = "twice")
+#> Error in igraph::graph_from_adjacency_matrix(adjmatrix = W, mode = "undirected",     weighted = TRUE, loops = "twice"): unused argument (loops = "twice")
 print(scoredec::s_coreness(g = g, W = NULL, mode = "all"))
 #> Error: object 'g' not found
 #> [1] 3 1 2 4 4
