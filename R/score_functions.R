@@ -23,7 +23,7 @@ s_coreness <- function(g = NULL, W = NULL, mode = "all") {
     # See:
     # https://github.com/igraph/rigraph/pull/3254#issue-7412923181
     W <- as_adjacency_matrix(g, names=FALSE, sparse=FALSE, weights="weight",
-                             loops = "once")
+                             loops = "twice")
     ## The following is faster, but it does not work correctly from igraph 3.0.0
     ## It assumes that E(g)$weight follows the ordering:
     ## (1,1), (1,2), (1,3), ..., (2,2), (2,3), ...

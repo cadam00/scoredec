@@ -1,6 +1,6 @@
 <!-- badges: start -->
 [![CRAN status](https://www.r-pkg.org/badges/version/scoredec)](https://CRAN.R-project.org/package=scoredec)
-[![Developmental version](https://img.shields.io/badge/devel%20version-0.1.3-blue.svg)](https://github.com/cadam00/scoredec)
+[![Developmental version](https://img.shields.io/badge/devel%20version-0.1.4-blue.svg)](https://github.com/cadam00/scoredec)
 [![R-CMD-check](https://github.com/cadam00/scoredec/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/cadam00/scoredec/actions/workflows/R-CMD-check.yaml)
 [![Codecov test coverage](https://codecov.io/gh/cadam00/scoredec/branch/main/graph/badge.svg)](https://app.codecov.io/gh/cadam00/scoredec?branch=main)
 [![DOI](https://zenodo.org/badge/840736839.svg)](https://zenodo.org/doi/10.5281/zenodo.13743047)
@@ -32,7 +32,7 @@ https://doi.org/10.32614/CRAN.package.scoredec.
 
 Alternatively, to cite the latest development version, please use:
 
-> Adam, C. (2027). scoredec: S-Core Graph Decomposition (v0.1.3). Zenodo.
+> Adam, C. (2027). scoredec: S-Core Graph Decomposition (v0.1.4). Zenodo.
 https://doi.org/10.5281/zenodo.13743047.
 
 

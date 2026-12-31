@@ -76,7 +76,7 @@ scoredec::s_coreness(g = NULL, W = W, mode = "in"))
 g <- igraph::graph_from_adjacency_matrix(adjmatrix = W,
                                          mode      = "undirected",
                                          weighted  = TRUE,
-                                         loops     = "once")
+                                         loops     = "twice")
 print(scoredec::s_coreness(g = g, W = NULL, mode = "all"))
 #> [1] 3 1 2 4 4
 }
