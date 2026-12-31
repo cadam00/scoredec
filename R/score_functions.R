@@ -20,19 +20,26 @@ s_coreness <- function(g = NULL, W = NULL, mode = "all") {
   
   if (is_null_W){
     if (!is_weighted(g)) return(coreness(g, mode = mode))
-    # W <- as_adj(g, names=FALSE, sparse=FALSE, attr='weight')
-    n <- vcount(g)
-    if (!is_directed(g) && (length(E(g)) == ((n * (n - 1) / 2) + n)) ){
-      ## Fast adjacency matrix for full connected undirected graph
-      if (is.double(E(g)$weight)){
-        W <- symadj(E(g)$weight, n)
-      } else {
-        W <- symadj_int(E(g)$weight, n)
-      }
-      
-    } else {
-      W <- as_adj(g, names=FALSE, sparse=FALSE, attr='weight')
-    }
+    # See:
+    # https://github.com/igraph/rigraph/pull/3254#issue-7412923181
+    W <- as_adjacency_matrix(g, names=FALSE, sparse=FALSE, weights="weight",
+                             loops = "once")
+    ## The following is faster, but it does not work correctly from igraph 3.0.0
+    ## It assumes that E(g)$weight follows the ordering:
+    ## (1,1), (1,2), (1,3), ..., (2,2), (2,3), ...
+    ## I will research more about this after my PhD.
+    # n <- vcount(g)
+    # if (!is_directed(g) && (length(E(g)) == ((n * (n - 1) / 2) + n)) ){
+    #   ## Fast adjacency matrix for full connected undirected graph
+    #   if (is.double(E(g)$weight)){
+    #     W <- symadj(E(g)$weight, n)
+    #   } else {
+    #     W <- symadj_int(E(g)$weight, n)
+    #   }
+    #   
+    # } else {
+    #   W <- as_adjacency_matrix(g, names=FALSE, sparse=FALSE, weights='weight')
+    # }
   }
   
   if (mode == "all"){

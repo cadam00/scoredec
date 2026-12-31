@@ -1,18 +1,18 @@
 #include <Rcpp.h>
 using namespace Rcpp;
 
-// [[Rcpp::export]]
-NumericMatrix symadj(NumericVector Eg, size_t n) {
-  size_t k = 0;
-  NumericMatrix W(n,n);
-  for(size_t i = 0; i < n; i++) {
-    for(size_t j = i; j < n; j++) {
-      W[i + j * n] = W[j + i * n] = Eg[k];
-      k++;
-    }
-  }
-  return W;
-}
+// // [[Rcpp::export]]
+// NumericMatrix symadj(NumericVector Eg, size_t n) {
+//   size_t k = 0;
+//   NumericMatrix W(n,n);
+//   for(size_t i = 0; i < n; i++) {
+//     for(size_t j = i; j < n; j++) {
+//       W[i + j * n] = W[j + i * n] = Eg[k];
+//       k++;
+//     }
+//   }
+//   return W;
+// }
 
 // [[Rcpp::export]]
 void sum_W_Wt_graph(NumericMatrix W) {

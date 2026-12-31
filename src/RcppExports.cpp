@@ -10,18 +10,6 @@ Rcpp::Rostream<true>&  Rcpp::Rcout = Rcpp::Rcpp_cout_get();
 Rcpp::Rostream<false>& Rcpp::Rcerr = Rcpp::Rcpp_cerr_get();
 #endif
 
-// symadj
-NumericMatrix symadj(NumericVector Eg, size_t n);
-RcppExport SEXP _scoredec_symadj(SEXP EgSEXP, SEXP nSEXP) {
-BEGIN_RCPP
-    Rcpp::RObject rcpp_result_gen;
-    Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< NumericVector >::type Eg(EgSEXP);
-    Rcpp::traits::input_parameter< size_t >::type n(nSEXP);
-    rcpp_result_gen = Rcpp::wrap(symadj(Eg, n));
-    return rcpp_result_gen;
-END_RCPP
-}
 // sum_W_Wt_graph
 void sum_W_Wt_graph(NumericMatrix W);
 RcppExport SEXP _scoredec_sum_W_Wt_graph(SEXP WSEXP) {
@@ -64,18 +52,6 @@ BEGIN_RCPP
     Rcpp::traits::input_parameter< NumericMatrix >::type W(WSEXP);
     Rcpp::traits::input_parameter< NumericVector >::type str_tmp(str_tmpSEXP);
     rcpp_result_gen = Rcpp::wrap(score_in(W, str_tmp));
-    return rcpp_result_gen;
-END_RCPP
-}
-// symadj_int
-IntegerMatrix symadj_int(IntegerVector Eg, size_t n);
-RcppExport SEXP _scoredec_symadj_int(SEXP EgSEXP, SEXP nSEXP) {
-BEGIN_RCPP
-    Rcpp::RObject rcpp_result_gen;
-    Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< IntegerVector >::type Eg(EgSEXP);
-    Rcpp::traits::input_parameter< size_t >::type n(nSEXP);
-    rcpp_result_gen = Rcpp::wrap(symadj_int(Eg, n));
     return rcpp_result_gen;
 END_RCPP
 }
@@ -126,12 +102,10 @@ END_RCPP
 }
 
 static const R_CallMethodDef CallEntries[] = {
-    {"_scoredec_symadj", (DL_FUNC) &_scoredec_symadj, 2},
     {"_scoredec_sum_W_Wt_graph", (DL_FUNC) &_scoredec_sum_W_Wt_graph, 1},
     {"_scoredec_sum_W_Wt", (DL_FUNC) &_scoredec_sum_W_Wt, 1},
     {"_scoredec_score_out", (DL_FUNC) &_scoredec_score_out, 2},
     {"_scoredec_score_in", (DL_FUNC) &_scoredec_score_in, 2},
-    {"_scoredec_symadj_int", (DL_FUNC) &_scoredec_symadj_int, 2},
     {"_scoredec_sum_W_Wt_graph_int", (DL_FUNC) &_scoredec_sum_W_Wt_graph_int, 1},
     {"_scoredec_sum_W_Wt_int", (DL_FUNC) &_scoredec_sum_W_Wt_int, 1},
     {"_scoredec_score_out_int", (DL_FUNC) &_scoredec_score_out_int, 2},

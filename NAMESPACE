@@ -1,6 +1,6 @@
 useDynLib(scoredec, .registration=TRUE)
 importFrom(Rcpp, evalCpp)
 importFrom(Rfast, "rowsums", "colsums")
-importFrom(igraph, "is_igraph", "coreness", "as_adj", "is_weighted", "vcount",
-           "is_directed", "E")
+importFrom(igraph, "is_igraph", "coreness", "as_adjacency_matrix",
+           "is_weighted", "vcount", "is_directed", "E")
 export("s_coreness")

@@ -1,9 +1,9 @@
 <!-- badges: start -->
 [![CRAN status](https://www.r-pkg.org/badges/version/scoredec)](https://CRAN.R-project.org/package=scoredec)
-[![Developmental version](https://img.shields.io/badge/devel%20version-0.1.2-blue.svg)](https://github.com/cadam00/scoredec)
+[![Developmental version](https://img.shields.io/badge/devel%20version-0.1.3-blue.svg)](https://github.com/cadam00/scoredec)
 [![R-CMD-check](https://github.com/cadam00/scoredec/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/cadam00/scoredec/actions/workflows/R-CMD-check.yaml)
-  [![Codecov test coverage](https://codecov.io/gh/cadam00/scoredec/branch/main/graph/badge.svg)](https://app.codecov.io/gh/cadam00/scoredec?branch=main)
-  [![DOI](https://zenodo.org/badge/840736839.svg)](https://zenodo.org/doi/10.5281/zenodo.13743047)
+[![Codecov test coverage](https://codecov.io/gh/cadam00/scoredec/branch/main/graph/badge.svg)](https://app.codecov.io/gh/cadam00/scoredec?branch=main)
+[![DOI](https://zenodo.org/badge/840736839.svg)](https://zenodo.org/doi/10.5281/zenodo.13743047)
 <!-- badges: end -->
 
 # **Introduction to scoredec**
@@ -26,13 +26,13 @@ remotes::install_github("cadam00/scoredec")
 
 To cite the official [(CRAN)](https://cran.r-project.org/) version, please use:
 
-> Adam, C. (2024). scoredec: S-Core Graph Decomposition.
+> Adam, C. (2026). scoredec: S-Core Graph Decomposition.
 R package version 0.1.2. Available at
 https://doi.org/10.32614/CRAN.package.scoredec.
 
 Alternatively, to cite the latest development version, please use:
 
-> Adam, C. (2024). scoredec: S-Core Graph Decomposition (v0.1.2). Zenodo.
+> Adam, C. (2027). scoredec: S-Core Graph Decomposition (v0.1.3). Zenodo.
 https://doi.org/10.5281/zenodo.13743047.
 
 
@@ -43,7 +43,7 @@ the traditional k-core algorithm. In particular, it is used for decomposing
 graph using the connections of the vertices. However, s-core is not restricted
 to only binary adjacency matrix like k-core algorithm (connected/not connected),
 but connectivity weights are utilized. A clear R implementation of the algorithm
-is done on **brainGraph** R package ([Watson, 2024](#ref-brainGraph)).
+is done on **brainGraph** R package ([Watson, 2027](#ref-brainGraph)).
 
 An expression of the flow chart for this s-core algorithm is shown on Fig.
 <a href="#ref-Figure1">1</a>. Note that the implementation of the **scoredec**
@@ -214,7 +214,7 @@ directions and weights is even harder. Therefore, the use of s-core algorithm is
 even more cruicial here. In correspondence to the use of in-degree and
 out-degree strength of vertices used on k-cores
 ([Csárdi and Nepusz 2006](#ref-csardi2006igraph);
-[Csárdi et al. 2024](#ref-igraph)), this algorithm is extended in the same way
+[Csárdi et al. 2027](#ref-igraph)), this algorithm is extended in the same way
 as well.
 
 ```r
@@ -304,7 +304,6 @@ plot(g,
 <span id="ref-Figure7"></span>Fig. 7: Out-degree s-coreness.
 </p>
 
-
 ## **References**
 
 Csárdi, Gábor, and Tamás Nepusz. (2006)
@@ -313,7 +312,7 @@ software package for complex network research</span>.” *InterJournal*
 Complex Systems: 1695. [https://igraph.org](https://igraph.org).
 
 Csárdi, Gábor, Tamás Nepusz, Vincent Traag, Szabolcs Horvát, Fabio
-Zanini, Daniel Noom, and Kirill Müller. 2024.
+Zanini, Daniel Noom, and Kirill Müller. 2027.
 *<span class="nocase" id="ref-igraph"> igraph: Network Analysis and
 Visualization in R</span>*. [https://doi.org/10.5281/zenodo.7682609](https://doi.org/10.5281/zenodo.7682609).
 
@@ -323,6 +322,6 @@ networks”</span>, <em>Phys. Rev. E.</em>, American Physical Society, <b>88</b>
 062819.
 [https://doi.org/10.1103/PhysRevE.88.062819](https://doi.org/10.1103/PhysRevE.88.062819).
 
-Watson, C.G. (2024). <span class="nocase" id="ref-brainGraph">“brainGraph: Graph
+Watson, C.G. (2027). <span class="nocase" id="ref-brainGraph">“brainGraph: Graph
 Theory Analysis of Brain MRI Data</span>”. R package version 3.1.0.
 [https://doi.org/10.32614/CRAN.package.brainGraph](https://doi.org/10.32614/CRAN.package.brainGraph).

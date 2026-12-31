@@ -12,7 +12,8 @@ test_that("s_coreness g and W work double", {
   # Create a dummy undirected graph
   g <- igraph::graph_from_adjacency_matrix(adjmatrix = W,
                                            mode      = "undirected",
-                                           weighted  = TRUE)
+                                           weighted  = TRUE,
+                                           loops     = "once")
   expect_equal(scoredec::s_coreness(g = g, W = NULL, mode = "all"),
                c(3, 1, 2, 4, 4))
   
@@ -25,7 +26,8 @@ test_that("s_coreness g and W work double", {
 
   g <- igraph::graph_from_adjacency_matrix(adjmatrix = W,
                                            mode      = "undirected",
-                                           weighted  = FALSE)
+                                           weighted  = FALSE,
+                                           loops     = "once")
 
   expect_equal(scoredec::s_coreness(g = g),
                igraph::coreness(g = g))
@@ -38,7 +40,8 @@ test_that("s_coreness g and W work double", {
   
   g <- igraph::graph_from_adjacency_matrix(adjmatrix = W,
                                            mode      = "undirected",
-                                           weighted  = TRUE)
+                                           weighted  = TRUE,
+                                           loops     = "once")
   
   expect_equal(scoredec::s_coreness(g = g),
                c(3, 1, 5, 2, 4))
@@ -69,7 +72,8 @@ test_that("s_coreness g and W work integer", {
   # Create a dummy undirected graph
   g <- igraph::graph_from_adjacency_matrix(adjmatrix = W,
                                            mode      = "undirected",
-                                           weighted  = TRUE)
+                                           weighted  = TRUE,
+                                           loops     = "once")
   igraph::E(g)$weight <- as.integer(igraph::E(g)$weight)
   
   expect_equal(scoredec::s_coreness(g = g, W = NULL, mode = "all"),
@@ -98,7 +102,8 @@ test_that("s_coreness g and W work integer", {
   
   g <- igraph::graph_from_adjacency_matrix(adjmatrix = W,
                                            mode      = "undirected",
-                                           weighted  = TRUE)
+                                           weighted  = TRUE,
+                                           loops     = "once")
   igraph::E(g)$weight <- as.integer(igraph::E(g)$weight)
   
   expect_equal(scoredec::s_coreness(g = g),

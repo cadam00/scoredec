@@ -49,7 +49,7 @@ Eidsaa, M. and Almaas, E. (2013) ‘s-core network decomposition: A generalizati
 of k-core analysis to weighted networks’, \emph{Phys. Rev. E.}, American
 Physical Society, \bold{88}, 062819. \doi{10.1103/PhysRevE.88.062819}.
 
-Watson, C.G. (2024). brainGraph: Graph Theory Analysis of Brain MRI Data.
+Watson, C.G. (2027). brainGraph: Graph Theory Analysis of Brain MRI Data.
 R package version 3.1.0. \doi{10.32614/CRAN.package.brainGraph}.
 }
 
@@ -75,7 +75,8 @@ scoredec::s_coreness(g = NULL, W = W, mode = "in"))
 # Create a dummy undirected graph
 g <- igraph::graph_from_adjacency_matrix(adjmatrix = W,
                                          mode      = "undirected",
-                                         weighted  = TRUE)
+                                         weighted  = TRUE,
+                                         loops     = "once")
 print(scoredec::s_coreness(g = g, W = NULL, mode = "all"))
 #> [1] 3 1 2 4 4
 }
